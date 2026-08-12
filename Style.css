@@ -1,0 +1,350 @@
+body{
+    margin: 0px;
+    font-family: "Inter", sans-serif;
+}
+.DivPrincipal{
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(Desktop33.png);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivTituloPrincipal{
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(1.5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.TituloGrande{
+    font-size: 50px;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    margin: 10px;
+    line-height: 1.5;
+}
+.TituloPequeno{
+    font-size: 30px;
+    color: white;
+    font-family: "Inter", sans-serif;
+    font-weight: 700;
+    text-align: center;
+    margin: 15px;
+    line-height: 1.5;
+}
+.BotaoConfirmar{
+    width: 400px;
+    height: 55px;
+    background-color: #7ED957;
+    border-radius: 25px;
+    border: 2px solid black;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivTitulo{
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.aBotao{
+    text-decoration: none;
+    color: black;
+}
+.Carrinho{
+    width: 40px;
+    height: 40px;
+}
+.TextoBotao{
+    color: black;
+    font-size: 25px;
+    font-weight: 700;
+    margin-left: 10px;
+    font-family: "Inter", sans-serif;
+}
+.Logo{
+    width: 130px;
+    height: 130px;
+    position: absolute;
+    left: 3%;
+    top: 3%;
+    transform: translate(-3%, -5%);
+    object-fit: cover;
+}
+.DivBeneficios{
+    width: 100%;
+    height: 30vh;
+    background-color: #4E3F8C;
+    border-top: 1px solid black ;
+    display: grid;
+    grid-template-columns: repeat(3, 33.33%);
+}
+.Div1Beneficio{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivFundoBeneficios{
+    width: 80%;
+    height: 60%;
+    background-color: #5F4FA8;
+    border-radius: 25px;
+    display: grid;
+    grid-template-columns: 40% 60%;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+}
+.Caminhao{
+    width: 100px;
+    height: 100px;
+    border: 2px solid white;
+    border-radius: 15px;
+    padding: 10px;
+}
+.DivDentroDoFundo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.TituloBeneficios{
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    margin: 0px;
+    height: 50px;
+}
+.TextoBeneficios{
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    margin: 0px;
+    line-height: 1.3;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.DivDentroDoFundo1{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.DivProduto{
+    width: 100%;
+    height: 110vh;
+    background-color: #5F4FA8;
+    display: grid;
+    grid-template-rows: 12% 45% 30% 13%;
+}
+.TituloProdutosEmAlta{
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    font-family: "Inter", sans-serif;
+    margin: 0px;
+    display: flex;
+    align-items: center;
+    margin-top: 17px;
+    margin-left: 20px;
+    height: 40px;
+}
+.DivProdutosEmAlta{
+    display: flex;
+    align-items: end;
+}
+.Top{
+    width: 50px;
+    height: 50px;
+    margin-left: 50px;
+}
+.DivProdutoVenda{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.DivFundoProdutoEmAlta{
+    width: 80%;
+    height: 85%;
+    background-color: #4E3F8C;
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    justify-content: space-between;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+}
+.DivImagemProduto{
+    background-image: url(Ditto.png);
+    border-radius: 25px;
+    width: 35%;
+    height: 100%;
+}
+.DivTextoProduto{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    margin-right: 15%;
+}
+.TituloProdutoEmAlta1{
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 0px;
+    margin-top: 0px;
+}
+.DivNota{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Estrela{
+    width: 30px;
+    height: 30px;
+}
+.TextoNota{
+    font-size: 20px;
+    color: white;
+    font-weight: 700;
+}
+.TextoProdutoEmAlta{
+    font-size: 22px;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+    margin: 0px;
+}
+.AProduto{
+    text-decoration: none;
+    color: white;
+}
+.DivMaisProdutos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+}
+.seta{
+    width: 50px;
+    height: 50px;
+}
+.TextoMaisProdutos{
+    font-size: 30px;
+    color: white;
+    font-weight: 700;
+    margin-left: 20px;
+}
+.DivRodape{
+    width: 100%;
+    height: 20vh;
+    background-color: #4E3F8C;
+    border-top: solid 1px;
+    display: grid;
+    grid-template-columns: 33.3% 33.3% 33.3%;
+}
+.DivRedesSociais{
+    border-right: solid 1px black;
+    display: flex;
+    justify-content: start;
+    flex-direction: column;
+    align-items: center;
+    border-left: solid 1px black;
+}
+.DivSobreNos{
+    border-right: solid 1px black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+.IconesRodape{
+    width: 40px;
+    height: 40px;
+    border: solid 1px white;
+    border-radius: 7px;
+}
+.DivIconesRodape{
+    width: 50%;
+    height: 5%;
+    display: flex;
+    justify-content: space-around;
+}
+.TituloRedesSociais{
+    font-size: 22px;
+    color: #9C9C9C;
+    font-weight: 600;
+    margin-top: 6%;
+}
+.IconesSobreNos{
+    width: 40px;
+    height: 40px;
+}
+.TextoSobreNos{
+    font-size: 18px;
+    color: white;
+    text-decoration: none;
+    margin-left: 2%;
+}
+.DivTextoSobreNos{
+    width: 40%;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.DivAvaliações{
+    display: grid;
+    grid-template-columns: repeat(3, 33.33%);
+}
+.DivFlexAvaliação{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.FundoAvaliações{
+    width: 80%;
+    height: 85%;
+    background-color: #4E3F8C;
+    border-radius: 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0px 0.5px 2px 0.5px rgba(0, 0, 0, 0.8);
+}
+.Estrelinha{
+    width: 23px;
+    height: 23px;
+}
+.TextoAvaliação{
+    font-size: 18px;
+    color: white;
+    font-weight: 600;
+    margin: 10px;
+    text-align: center;
+    line-height: 1.3;
+}
+.FotoDePerfil{
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50px;
+    margin-top: 5px;
+}
+.NomeAvaliação{
+    font-size: 20px;
+    color: white;
+    font-weight: 600;
+    margin: 10px;
+}
